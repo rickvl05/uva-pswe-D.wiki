@@ -1,5 +1,6 @@
 Voor het installeren / executen hebben we een documentatie online staan op: https://remcohoger.itch.io/t-stax
 
+# Menu
 Bij het opstarten van het spel kom je op de home screen beland met meerdere Kloppen.
 
 Tutorial: Hier wordt je in een singleplayer tutorial level gestopt. Alle mogelijkheden qua controls worden hier laten zien om een idee te geven hoe je het spel kan spelen.
