@@ -7,3 +7,4 @@ TODO:
 - [ ] Chat
 - [ ] Main game loop, start, finish, resetting, etc.
 - [ ] More level editor things.
+- [ ] Page about testing + open beta
