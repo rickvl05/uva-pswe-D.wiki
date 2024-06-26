@@ -1,5 +1,8 @@
 # Introduction
+In T-Stack, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. Whether it's arranging obstacles, setting up challenges, or defining the aesthetic backdrop, the level editor provides a user-friendly interface for crafting intricate gameplay experiences. Players can experiment with different combinations of assets to tailor levels to their preferences, fostering creativity and offering endless possibilities for game design.
+
 # Implementation Choices
+
 ## Use of TileMap for Tile Management
 
 The TileMap node is used to place tiles in the game. This provides an efficient way to build a game world with a grid-based layout. By using TileMap, tiles can be easily placed, erased, and edited using grid coordinates. This choice enhances the modularity of the editor and facilitates easier level design and customization.
