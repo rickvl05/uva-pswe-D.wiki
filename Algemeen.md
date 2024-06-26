@@ -25,3 +25,7 @@ De game is gemaakt in GoDot, een game engine die makkelijk te leren is voor nieu
 ## State machine
 -- To be contintued
 
+# Testing
+## Unit Tests
+We used GUT (Godot Unit Testing) for our unit testing. GUT is a powerful testing framework designed specifically for the Godot Engine. It allows for easy creation and execution of unit tests, ensuring that our game's codebase remains reliable and maintainable.
+
