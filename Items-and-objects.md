@@ -10,7 +10,7 @@ The crate can be used to elevate players to greater heights. The crate is the mo
 The key is used to open Level doors so that players can finish a level. Along with the crate, the key doesn't have any special functionality itself, since the level door checks if it collides with a key.
 
 ## Lantern
-Broh
+The latern is an item which emits light. The lantern uses a 2D circular gradient to calculate how much brightness it needs to add on top of the current lighting. The lantern makes use of the PointLight2D node to achieve this easily. The center of the lantern also emits some particles which resemble a flame. The particle effects are done using Godot's particle system.
 
 ## Time bomb
 Kaboom!!!1!
