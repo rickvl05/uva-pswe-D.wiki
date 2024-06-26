@@ -1,5 +1,5 @@
 # Introduction
-In T-Stack, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. Whether it's arranging obstacles, setting up challenges, or defining the aesthetic backdrop, the level editor provides a user-friendly interface for crafting intricate gameplay experiences. Players can experiment with different combinations of assets to tailor levels to their preferences, fostering creativity and offering endless possibilities for game design.
+In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. Whether it's arranging obstacles, setting up challenges, or defining the aesthetic backdrop, the level editor provides a user-friendly interface for crafting intricate gameplay experiences. Players can experiment with different combinations of assets to tailor levels to their preferences, fostering creativity and offering endless possibilities for game design.
 
 # Implementation Choices
 
