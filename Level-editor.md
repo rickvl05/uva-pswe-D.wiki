@@ -1,27 +1,24 @@
-# Inleiding
-# keuzes van implementatie
-### Gebruik van TileMap voor Tegelbeheer
+# Introduction
+# Implementation Choices
+## Use of TileMap for Tile Management
 
-De TileMap node wordt gebruikt om tegels in het spel te plaatsen. Dit biedt een efficiënte manier om een spelwereld op te bouwen met een grid-based layout. Door TileMap te gebruiken, kunnen tiles eenvoudig worden geplaatst, gewist en bewerkt met behulp van gridcoördinaten. Deze keuze verhoogt de modulariteit van de editor en maakt het gemakkelijker om levels te ontwerpen en aan te passen.
-### Optimalisatie met Voorbeeldweergave (preview)
+The TileMap node is used to place tiles in the game. This provides an efficient way to build a game world with a grid-based layout. By using TileMap, tiles can be easily placed, erased, and edited using grid coordinates. This choice enhances the modularity of the editor and facilitates easier level design and customization.
+## Optimization with Preview Display
 
-Om de gebruikerservaring te verbeteren, wordt een voorbeeldweergave (preview) gebruikt bij het slepen en tekenen van tiles. Voordat een actie wordt voltooid, zoals het voltooien van een lijn of vierkant, wordt een tijdelijke voorbeeldweergave getoond van hoe de tiles eruit zouden zien als ze worden geplaatst. Dit minimaliseert het aantal ongedaanmakingen (undos) door gebruikers en maakt het mogelijk om visuele feedback te geven voordat tiles definitief worden geplaatst.
-### Gebruik van Export Variabelen voor Aanpasbaarheid
+To enhance the user experience, a preview display is used when dragging and drawing tiles. Before completing an action, such as finishing a line or square, a temporary preview is shown of how the tiles would look once placed. This minimizes undo actions by users and allows for visual feedback before final placement of tiles.
+## Use of Export Variables for Customizability
 
-Door belangrijke variabelen zoals cam_spd, max_zoom, min_zoom, enzovoort te markeren met export, zijn deze variabelen toegankelijk vanuit de Godot Inspector. Dit maakt het mogelijk om de editor aan te passen en af te stemmen op specifieke behoeften zonder dat er handmatige aanpassingen in de code nodig zijn. Het verhoogt ook de flexibiliteit bij het afstemmen van de editor op verschillende projecten en vereisten.
-### Signaalgebruik voor Inter-Node Communicatie
+By marking important variables such as cam_spd, max_zoom, min_zoom, etc., with export, these variables are accessible from the Godot Inspector. This enables customization of the editor to specific needs without requiring manual code adjustments. It also increases flexibility in adapting the editor to different projects and requirements.
+## Signal Usage for Inter-Node Communication
 
-Het gebruik van signalen, zoals move_editor_finished, biedt een gestructureerde manier om inter-node communicatie te ondersteunen binnen de scene tree. Signalen worden uitgezonden wanneer bepaalde gebeurtenissen plaatsvinden, waardoor andere nodes binnen het project kunnen reageren op die gebeurtenissen zonder directe koppelingen tussen nodes te vereisen. Dit bevordert de modulaire opbouw en onderhoud van de editor.
-### Het opslaan in JSON files
-In het Save en Load bestand is er bewust gekozen voor JSON files in plaats van directe scene-instanties, wat verschillende voordelen biedt voor de ontwikkeling en het beheer van levels. Door JSON te gebruiken kunnen gegevens op een gestructureerde wijze worden opgeslagen, los van de specifieke toestand van de scene op het moment van opslaan. Dit bevordert de georganiseerde gegevensstructurering en maakt het gemakkelijker om de gegevens te beheren en te onderhouden gedurende de ontwikkelingscyclus.
+Using signals, such as move_editor_finished, provides a structured way to support inter-node communication within the scene tree. Signals are emitted when specific events occur, allowing other nodes within the project to react to these events without direct node-to-node connections. This promotes modular construction and maintenance of the editor.
+## Saving in JSON Files
+When developing our level editor, we made a deliberate choice to store levels using JSON (JavaScript Object Notation) instead of scene instances due to several strategic advantages. JSON provides a structured format that efficiently represents essential level data such as tile placements, object properties, and game mechanics parameters without the overhead of scene hierarchies or transient states. This structured approach supports clarity in data organization, crucial for managing and maintaining level configurations effectively during iterative development. It allows us to iterate on level designs more flexibly by separating data from specific scene configurations, ensuring that modifications to the editor’s node hierarchy do not necessitate rewriting level data. JSON's human-readable format also facilitates collaboration among team members and integrates seamlessly with version control systems, enabling efficient tracking of changes and maintaining data integrity across collaborative development efforts. Moreover, JSON's platform-agnostic nature ensures compatibility across different platforms and simplifies data exchange between various operating systems and development environments. While scene instances may offer optimized runtime performance within the game engine, modern JSON parsing and serialization techniques mitigate potential performance overhead during data loading and saving processes. This approach streamlines our workflow, enhancing efficiency in managing, editing, and transferring level data, thereby supporting agile development practices and enabling swift iteration on level content. Overall, adopting JSON for level storage in our editor aligns with our goal to deliver scalable, platform-agnostic solutions for game level creation and management, emphasizing robust data management practices that optimize our workflow and elevate the quality of our game development endeavors.
 
-Het belangrijkste voordeel van het gebruik van JSON is de onafhankelijkheid van de scene-status tijdens het laden en opslaan van gegevens. In tegenstelling tot directe scene-instanties, waarbij de opgeslagen gegevens sterk afhankelijk zijn van de exacte configuratie en toestand van de scene, kunnen JSON-gegevens consistent worden geladen en opgeslagen zonder dat dit beïnvloed wordt door veranderingen in de scene tijdens de ontwikkeling.
+## Bresenham's Line Algorithm
 
+Bresenham's line algorithm is a raster-based algorithm used for drawing straight lines between two points. The main advantage of this algorithm lies in its efficiency and ability to work with integer values, ensuring fast calculations and precise placement of pixels or tiles.
 
+#### How It Works
 
-# Bresenham's Line Algorithm
-
-Bresenham's line algorithm is een raster-gebaseerd algoritme dat gebruikt wordt voor het tekenen van rechte lijnen tussen twee punten. Het belangrijkste voordeel van dit algoritme is de efficiëntie en de mogelijkheid om met geheel getallen te werken, wat zorgt voor snelle berekeningen en nauwkeurige plaatsing van pixels of tiles.
-Hoe het Werkt
-
-Het algoritme begint met de begin- en eindcoördinaten van de lijn en bepaalt vervolgens welke punten op de raster moeten worden gemarkeerd om de lijn te vormen. Het berekent de verschillen in de x- en y-coördinaten (dx en dy) en gebruikt deze waarden om te bepalen welke richting de lijn opgaat. Het algoritme volgt een beslissingsproces om te bepalen of de lijn meer horizontaal of verticaal beweegt, en markeert de juiste punten op het raster terwijl het deze beslissingen neemt.
+The algorithm starts with the starting and ending coordinates of the line and then determines which points on the raster should be marked to form the line. It calculates the differences in the x- and y-coordinates (dx and dy) and uses these values to determine the direction of the line. The algorithm follows a decision-making process to determine whether the line moves more horizontally or vertically, marking the appropriate points on the raster as it makes these decisions.
