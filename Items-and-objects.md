@@ -27,18 +27,18 @@ To decide wether a collision with the trampoline is valid (i.e. a player or obje
 Also, when a player is holding a trampoline, or a player is holding a player which holds a trampoline, the trampoline is disabled for the players which are in the holding chain. Players which are not holding said trampoline can still bounce off of it.
 
 # Objects
-In this section, all the objects within T-Stax will be discussed.
+In this section, all the objects within T-Stax will be discussed. All objects inhert from the StaticBody2D node and cannot be picked up by players.
 
 ## Death Spikes
-owee!
+Death spikes are an object which call the `kill` method of a player when it collides with its 'killzone'.
 
 ## Destroyable Block
-kabooomm!!!
+Destroyable blocks are an object which can be destoyed if its `kill` method is called. When this method is called (This is only possible by the bomb), it will make an rpc call to call `queue_free()` on itself, freeing it from memory and destroying it.
 
-## Leveldoor
-yay!
+## Level door
+The level door is an object which transitions players between levels.
 
 ## Platform
-bbzzz!
+The platform is an object which is used to transport players upward.
 
 
