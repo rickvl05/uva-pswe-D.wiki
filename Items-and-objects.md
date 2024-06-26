@@ -13,7 +13,7 @@ The key is used to open Level doors so that players can finish a level. Along wi
 The latern is an item which emits light. The lantern uses a 2D circular gradient to calculate how much brightness it needs to add on top of the current lighting. The lantern makes use of the PointLight2D node to achieve this easily. The center of the lantern also emits some particles which resemble a flame. The particle effects are done using Godot's particle system.
 
 ## Time bomb
-Kaboom!!!1!
+The time bomb is an item which explodes after a set time. The bomb will be ignited if the player touches the bomb or picks it up. When the bomb is ignited, it will emit yellow particles from the fuse to signal that the bomb is lit. If $\frac{1}{3}$ of the time has elapsed, the bomb will also emit orange particles, and after $\frac{2}{3}$ of the time it will also emit red particles. If the time has elapsed, the bomb will explode. It will call the `kill` method on all colliding bodies in its exploding radius and it will emit exploding particles. After the exploding particles are done emitting, the bomb will respawn.
 
 ## Trampoline
 Boing!
