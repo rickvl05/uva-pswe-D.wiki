@@ -12,6 +12,13 @@ Door belangrijke variabelen zoals cam_spd, max_zoom, min_zoom, enzovoort te mark
 ### Signaalgebruik voor Inter-Node Communicatie
 
 Het gebruik van signalen, zoals move_editor_finished, biedt een gestructureerde manier om inter-node communicatie te ondersteunen binnen de scene tree. Signalen worden uitgezonden wanneer bepaalde gebeurtenissen plaatsvinden, waardoor andere nodes binnen het project kunnen reageren op die gebeurtenissen zonder directe koppelingen tussen nodes te vereisen. Dit bevordert de modulaire opbouw en onderhoud van de editor.
+### Het opslaan in JSON files
+In het Save en Load bestand is er bewust gekozen voor JSON files in plaats van directe scene-instanties, wat verschillende voordelen biedt voor de ontwikkeling en het beheer van levels. Door JSON te gebruiken kunnen gegevens op een gestructureerde wijze worden opgeslagen, los van de specifieke toestand van de scene op het moment van opslaan. Dit bevordert de georganiseerde gegevensstructurering en maakt het gemakkelijker om de gegevens te beheren en te onderhouden gedurende de ontwikkelingscyclus.
+
+Het belangrijkste voordeel van het gebruik van JSON is de onafhankelijkheid van de scene-status tijdens het laden en opslaan van gegevens. In tegenstelling tot directe scene-instanties, waarbij de opgeslagen gegevens sterk afhankelijk zijn van de exacte configuratie en toestand van de scene, kunnen JSON-gegevens consistent worden geladen en opgeslagen zonder dat dit beïnvloed wordt door veranderingen in de scene tijdens de ontwikkeling.
+
+
+
 # Bresenham's Line Algorithm
 
 Bresenham's line algorithm is een raster-gebaseerd algoritme dat gebruikt wordt voor het tekenen van rechte lijnen tussen twee punten. Het belangrijkste voordeel van dit algoritme is de efficiëntie en de mogelijkheid om met geheel getallen te werken, wat zorgt voor snelle berekeningen en nauwkeurige plaatsing van pixels of tiles.
