@@ -1,6 +1,6 @@
 # Game spelen
 ## Inleiding
-T-Stacks is een mulitplayer platformer game met als hoofdmechanic het oppakken van objecten en elkaar. Het doel is om bij elk level naar het einde te komen door middel van parkour en puzzels. Samenwerking is hierbij belangrijk dus kies vrienden waar je op kan bouwen (letterlijk)!
+T-Stax is een mulitplayer platformer game met als hoofdmechanic het oppakken van objecten en elkaar. Het doel is om bij elk level naar het einde te komen door middel van parkour en puzzels. Samenwerking is hierbij belangrijk dus kies vrienden waar je op kan bouwen (letterlijk)!
 
 ## Installeren / executen
 Voor het installeren / executen hebben we een documentatie online staan op: https://remcohoger.itch.io/t-stax
