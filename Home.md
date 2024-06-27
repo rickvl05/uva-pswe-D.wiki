@@ -1,7 +1,7 @@
 Welcome to the uva-pswe-D wiki!
 
 TODO:
-- [ ] Player movement. Grabbing, throwing, state machine etc.
+- [x] Player movement. Grabbing, throwing, state machine etc.
 - [ ] Multiplayer synchronization.
 - [ ] Lobby?
 - [ ] Chat
