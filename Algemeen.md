@@ -27,5 +27,6 @@ De game is gemaakt in GoDot, een game engine die makkelijk te leren is voor nieu
 
 # Testing
 ## Unit Tests
-We used GUT (Godot Unit Testing) for our unit testing. GUT is a powerful testing framework designed specifically for the Godot Engine. It allows for easy creation and execution of unit tests, ensuring that our game's codebase remains reliable and maintainable.
+We used GUT (Godot Unit Testing) for our unit testing. GUT is a powerful testing framework designed specifically for the Godot Engine. It allows for easy creation and execution of unit tests, ensuring that our game's codebase remains reliable and maintainable. We choose GUT since it is recommended by Godot. However we found that GUT does not allow, or does not make it easy, to do integration tests. Which is why choose to have an open beta where we let the community test our game and provide them with the means to report any bugs they might have found. 
+
 
