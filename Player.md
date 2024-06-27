@@ -15,6 +15,7 @@ when a player is instantiated. At the time of the egg breaking animation this
 is known and the player specific animation is played.
 
 State Flow:
+
 	Spawn -> Idle - When the egg breaking animation is finished and the player is on the floor.
 	Spawn -> Held - When the egg breaking animation is finished and the player is grabbed.
 from the sky.
@@ -23,6 +24,7 @@ from the sky.
 Players are in this state when they are not moving and not in the air. From this state, the player can grab or throw items/players and interact with doors.
 
 State Flow:
+
 	Idle -> Jump - When the player presses the jump button.
 	Idle -> Walk - When the player presses the left or right arrow keys.
 	Idle -> Fall - When the player is no longer on the floor.
@@ -42,6 +44,7 @@ State Flow:
 Players are in this state when they just pressed the jump button. From this state, the player can grab or throw items/players and interact with doors.
 
 State Flow:
+
 	Jump -> Idle - When the player is not moving and is on the ground.
 	Jump -> Walk - When the player is moving left or right and is on the ground.
 	Jump -> Fall - When the player is falling in the air.
@@ -51,6 +54,7 @@ State Flow:
 Players are in this state when they are falling through the air. From this state, the player can grab or throw items/players and interact with doors. Players can also move in this state.
 
 State Flow:
+
 	Fall -> Idle - When the player lands on the ground without moving horizontally.
 	Fall -> Walk - When the player lands on the ground and moves horizontally.
 	Fall -> Jump - When the player presses the jump button and has coyote time left.
@@ -60,12 +64,14 @@ State Flow:
 Players are in this state when they are held by another player. From this state, the player grab or throw items/players. The player can not move but they can flip their direction.
 
 State Flow:
+
 	Held -> Fall - When thrown by the player holding them.
 
 ### Death State
 Players are in this state when they are killed.
 
 State Flow:
+
 	Death -> Spawn - When the player dies, they enter the death state. After
 			 the death animation is finished, the player respawns and
 			 enters the spawn state.
