@@ -44,77 +44,77 @@ The algorithm starts with the starting and ending coordinates of the line and th
 Ons project houdt zich aan Green Coding-principes door het implementeren van verschillende technieken en praktijken die energie-efficiëntie en duurzaamheid bevorderen. Hieronder staan enkele specifieke voorbeelden uit onze code die laten zien hoe we Green Coding toepassen:
 Efficiënt geheugengebruik en minimale overhead
 **Lui laden van resources:**
-
-    @onready var current_item: PackedScene = null
-
+```GDScript
+@onready var current_item: PackedScene = null
+```
 In plaats van alle resources bij het opstarten te laden, gebruiken we @onready om items pas te laden wanneer ze daadwerkelijk nodig zijn. Dit voorkomt onnodig geheugengebruik en vermindert de initiële opstarttijd.
 
 ### Optimalisatie van rendering en verwerking
 
 **Efficiënte update-logica:**
-
-    func _process(_delta: float) -> void:
-        global_position = get_global_mouse_position()
-        if !GlobalLevelEditor.playing:
-            handle_editor(global_position)
-        else:
-            ...
-
+```GDScript
+func _process(_delta: float) -> void:
+    global_position = get_global_mouse_position()
+    if !GlobalLevelEditor.playing:
+        handle_editor(global_position)
+    else:
+        ...
+```
 De _process-functie verwerkt alleen noodzakelijke updates afhankelijk van de huidige status (zoals GlobalLevelEditor.playing). Dit minimaliseert onnodige berekeningen en verbetert de energie-efficiëntie.
 
 ### Vermijden van onnodige herhalingen en loops
 **Gebruik van efficiënte algoritmen voor tekenfunctionaliteit:**
-
-    func draw_line_tiles(start_pos: Vector2i, end_pos: Vector2i, layer: int):
+```GDScript
+func draw_line_tiles(start_pos: Vector2i, end_pos: Vector2i, layer: int):
+    ...
+    while true:
         ...
-        while true:
-            ...
-            if x0 == x1 and y0 == y1:
-                break
-            ...
-
+        if x0 == x1 and y0 == y1:
+            break
+        ...
+```
 Voor het tekenen van lijnen gebruiken we het Bresenham’s line-algoritme, dat efficiënt is in het berekenen van de punten van een rechte lijn zonder floating-point berekeningen. Dit vermindert de CPU-belasting en bespaart energie.
 
 ### Vermijden van onnodige objectcreatie en -destructie
 
 **Herbruikbare objecten:**
-
-    func complete_drag():
-        ...
-        var new_item = current_item.instantiate()
-        ...
-        new_item.queue_free()
-
+```GDScript
+func complete_drag():
+    ...
+    var new_item = current_item.instantiate()
+    ...
+    new_item.queue_free()
+```
 Objecten worden slechts tijdelijk gecreëerd wanneer nodig en meteen vrijgegeven (queue_free) zodra ze niet meer nodig zijn. Dit helpt het geheugenbeheer te optimaliseren en de energieverbruik te verminderen.
 
 ### Beheer van geheugen- en CPU-intensieve taken
 
 **Slim geheugenbeheer bij het plaatsen en verwijderen van items:**
-
-    func place_item(item_scene):
-        if item_scene and not is_item_already_placed(grid_position):
-            var new_item = item_scene.instantiate()
-            ...
-            placed_items[grid_position] = new_item
-            ...
-        else:
-            print("cell already occupied by item")
-
+```GDScript
+func place_item(item_scene):
+    if item_scene and not is_item_already_placed(grid_position):
+        var new_item = item_scene.instantiate()
+        ...
+        placed_items[grid_position] = new_item
+        ...
+    else:
+        print("cell already occupied by item")
+```
 Items worden alleen geplaatst als ze nog niet op dezelfde locatie bestaan, wat dubbel werk en onnodig geheugenverbruik voorkomt.
 
 ### Gebalanceerde camera- en viewport-bewerkingen
 
 **Beperkte zoomniveaus voor energie-efficiëntie:**
-
+```GDScript
     @export var max_zoom: float = 2.0
     @export var min_zoom: float = 0.5
-
+```
 Door het instellen van minimale en maximale zoomniveaus beperken we de hoeveelheid rendering die nodig is, wat energie bespaart, vooral bij hogere zoomniveaus die meer grafische kracht vereisen.
 
 ### Dynamische en verantwoorde resourcebeheer
 
 **Vermijden van overmatige opslag en laden van gegevens:**
-
+```GDScript
     func save_test(path):
         ...
         for coordinates in tile_map.placed_items.keys():
@@ -124,7 +124,6 @@ Door het instellen van minimale en maximale zoomniveaus beperken we de hoeveelhe
         var json = JSON.stringify(saved_data)
         file.store_string(json)
         file.close()
-    
-
-    Bij het opslaan van gegevens wordt alleen de essentiële informatie vastgelegd, waardoor de opslagruimte wordt geminimaliseerd en de laadtijden worden verkort.
+``` 
+Bij het opslaan van gegevens wordt alleen de essentiële informatie vastgelegd, waardoor de opslagruimte wordt geminimaliseerd en de laadtijden worden verkort.
 
