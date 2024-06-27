@@ -4,19 +4,19 @@ In T-Stax, there's also a level editor that allows you to create your own levels
 
 The level editor interface is designed for ease of use and efficiency, featuring a toolbar at the top and a palette of items, tiles, and backgrounds on the right.
 
-Toolbar Buttons: 
+**Toolbar Buttons:** 
 The toolbar includes buttons for essential actions such as Save, Load, Clear, Test, and Exit. These buttons provide quick access to common functions, streamlining the editing process.
 
-Mode Selection: 
+**Mode Selection:**
 Options for drawing lines, erasing, and creating squares are available, allowing for versatile editing capabilities. The square toggle, in particular, enables users to easily create large squares, simplifying the process of designing larger structures or areas within the level.
 
-Dark Mode Toggle:
+**Dark Mode Toggle:**
  A toggle for Dark Mode is included, so that you also can make dark levels.
 
-Item, Tile, and Background Palette: 
+**Item, Tile, and Background Palette:** 
 The right side of the interface displays the available items, tiles, and backgrounds that can be used in level design. This palette allows users to easily select and place different assets in the level, including the option to change the background, providing additional customization for the visual style of the level.
 
-Grid-Based Canvas: 
+**Grid-Based Canvas:** 
 The main editing area is a grid-based canvas, where users can place and manipulate tiles and items. The grid ensures alignment and precision in design.
 
 # Implementation Choices
@@ -37,7 +37,5 @@ When developing our level editor, we made a deliberate choice to store levels us
 ## Bresenham's Line Algorithm
 
 Bresenham's line algorithm is a raster-based algorithm used for drawing straight lines between two points. The main advantage of this algorithm lies in its efficiency and ability to work with integer values, ensuring fast calculations and precise placement of pixels or tiles.
-
 #### How It Works
-
 The algorithm starts with the starting and ending coordinates of the line and then determines which points on the raster should be marked to form the line. It calculates the differences in the x- and y-coordinates (dx and dy) and uses these values to determine the direction of the line. The algorithm follows a decision-making process to determine whether the line moves more horizontally or vertically, marking the appropriate points on the raster as it makes these decisions.
