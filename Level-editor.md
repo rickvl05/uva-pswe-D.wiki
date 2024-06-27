@@ -41,17 +41,17 @@ Bresenham's line algorithm is a raster-based algorithm used for drawing straight
 The algorithm starts with the starting and ending coordinates of the line and then determines which points on the raster should be marked to form the line. It calculates the differences in the x- and y-coordinates (dx and dy) and uses these values to determine the direction of the line. The algorithm follows a decision-making process to determine whether the line moves more horizontally or vertically, marking the appropriate points on the raster as it makes these decisions.
 
 # Green-coding
-Ons project houdt zich aan Green Coding-principes door het implementeren van verschillende technieken en praktijken die energie-efficiëntie en duurzaamheid bevorderen. Hieronder staan enkele specifieke voorbeelden uit onze code die laten zien hoe we Green Coding toepassen:
-Efficiënt geheugengebruik en minimale overhead
-**Lui laden van resources:**
+Our project adheres to Green Coding principles by implementing various techniques and practices that promote energy efficiency and sustainability. Below are some specific examples from our code that demonstrate how we apply Green Coding:
+
+**Lazy Loading of Resources:**
 ```GDScript
 @onready var current_item: PackedScene = null
 ```
-In plaats van alle resources bij het opstarten te laden, gebruiken we @onready om items pas te laden wanneer ze daadwerkelijk nodig zijn. Dit voorkomt onnodig geheugengebruik en vermindert de initiële opstarttijd.
+Instead of loading all resources at startup, we use @onready to load items only when they are actually needed. This prevents unnecessary memory usage and reduces initial startup time.
 
-### Optimalisatie van rendering en verwerking
+### Optimization of Rendering and Processing
 
-**Efficiënte update-logica:**
+**Efficient Update Logic:**
 ```GDScript
 func _process(_delta: float) -> void:
     global_position = get_global_mouse_position()
@@ -63,7 +63,7 @@ func _process(_delta: float) -> void:
 De _process-functie verwerkt alleen noodzakelijke updates afhankelijk van de huidige status (zoals GlobalLevelEditor.playing). Dit minimaliseert onnodige berekeningen en verbetert de energie-efficiëntie.
 
 ### Vermijden van onnodige herhalingen en loops
-**Gebruik van efficiënte algoritmen voor tekenfunctionaliteit:**
+**Using Efficient Algorithms for Drawing Functions:**
 ```GDScript
 func draw_line_tiles(start_pos: Vector2i, end_pos: Vector2i, layer: int):
     ...
@@ -73,11 +73,10 @@ func draw_line_tiles(start_pos: Vector2i, end_pos: Vector2i, layer: int):
             break
         ...
 ```
-Voor het tekenen van lijnen gebruiken we het Bresenham’s line-algoritme, dat efficiënt is in het berekenen van de punten van een rechte lijn zonder floating-point berekeningen. Dit vermindert de CPU-belasting en bespaart energie.
+For drawing lines, we use the Bresenham’s line algorithm, which is efficient in computing the points of a straight line without floating-point calculations. This reduces CPU load and saves energy.
+### Avoiding Unnecessary Object Creation and Destruction
 
-### Vermijden van onnodige objectcreatie en -destructie
-
-**Herbruikbare objecten:**
+**Reusable objects:**
 ```GDScript
 func complete_drag():
     ...
@@ -85,11 +84,11 @@ func complete_drag():
     ...
     new_item.queue_free()
 ```
-Objecten worden slechts tijdelijk gecreëerd wanneer nodig en meteen vrijgegeven (queue_free) zodra ze niet meer nodig zijn. Dit helpt het geheugenbeheer te optimaliseren en de energieverbruik te verminderen.
+Objects are created only temporarily when needed and are immediately freed (queue_free) once they are no longer needed. This helps optimize memory management and reduce energy consumption.
 
-### Beheer van geheugen- en CPU-intensieve taken
+### Managing Memory and CPU-Intensive Tasks
 
-**Slim geheugenbeheer bij het plaatsen en verwijderen van items:**
+**Smart Memory Management When Placing and Removing Items:**
 ```GDScript
 func place_item(item_scene):
     if item_scene and not is_item_already_placed(grid_position):
@@ -100,20 +99,20 @@ func place_item(item_scene):
     else:
         print("cell already occupied by item")
 ```
-Items worden alleen geplaatst als ze nog niet op dezelfde locatie bestaan, wat dubbel werk en onnodig geheugenverbruik voorkomt.
+Items are placed only if they do not already exist in the same location, preventing redundant work and unnecessary memory usage.
 
-### Gebalanceerde camera- en viewport-bewerkingen
+### Balanced Camera and Viewport Operations
 
-**Beperkte zoomniveaus voor energie-efficiëntie:**
+**Limited Zoom Levels for Energy Efficiency:**
 ```GDScript
     @export var max_zoom: float = 2.0
     @export var min_zoom: float = 0.5
 ```
-Door het instellen van minimale en maximale zoomniveaus beperken we de hoeveelheid rendering die nodig is, wat energie bespaart, vooral bij hogere zoomniveaus die meer grafische kracht vereisen.
+By setting minimum and maximum zoom levels, we limit the amount of rendering required, saving energy, especially at higher zoom levels which demand more graphical power.
 
-### Dynamische en verantwoorde resourcebeheer
+### Dynamic and Responsible Resource Management
 
-**Vermijden van overmatige opslag en laden van gegevens:**
+**Avoiding Excessive Storage and Loading of Data::**
 ```GDScript
     func save_test(path):
         ...
@@ -125,5 +124,5 @@ Door het instellen van minimale en maximale zoomniveaus beperken we de hoeveelhe
         file.store_string(json)
         file.close()
 ``` 
-Bij het opslaan van gegevens wordt alleen de essentiële informatie vastgelegd, waardoor de opslagruimte wordt geminimaliseerd en de laadtijden worden verkort.
+When saving data, only essential information is recorded, minimizing storage space and shortening load times.
 
