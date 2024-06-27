@@ -36,9 +36,9 @@ Death spikes are an object which call the `kill` method of a player when it coll
 Destroyable blocks are an object which can be destoyed if its `kill` method is called. When this method is called (This is only possible by the bomb), it will make an rpc call to call `queue_free()` on itself, freeing it from memory and destroying it.
 
 ## Level door
-The level door is an object which transitions players between levels.
+The level door is used to transition between levels in the game. The door object can be locked or unlocked. If the door is locked, the player must find a key to unlock the door. Once the door is unlocked, the player can enter the door to transition to the next level. The door object also keeps track of the number of players that have entered the door. Once all players have entered the door, the door will transition to the next level.
 
 ## Platform
-The platform is an object which is used to transport players upward.
+The platform requires a certain amount of players to be on it to move. Moving is done on the host player's machine, the clients then match the host's position.
 
 
