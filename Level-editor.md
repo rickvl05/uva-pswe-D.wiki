@@ -60,7 +60,7 @@ func _process(_delta: float) -> void:
     else:
         ...
 ```
-De _process-functie verwerkt alleen noodzakelijke updates afhankelijk van de huidige status (zoals GlobalLevelEditor.playing). Dit minimaliseert onnodige berekeningen en verbetert de energie-efficiëntie.
+The _process function handles only necessary updates depending on the current status (such as GlobalLevelEditor.playing). This minimizes unnecessary computations and improves energy efficiency.
 
 ### Avoiding Unnecessary Repetitions and Loops
 **Using Efficient Algorithms for Drawing Functions:**
