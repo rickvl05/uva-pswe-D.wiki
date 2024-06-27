@@ -25,6 +25,7 @@ Dino Sprites: [Link to dino sprites](https://arks.itch.io/dino-characters)
 Tileset: [Link to tile sets](https://analogstudios.itch.io/four-seasons-platformer-tileset)
 
 Custom Sprites: Created using [Aseprite](https://www.aseprite.org/)
-Conclusion
+
+## Conclusion
 
 We hope you enjoy the visuals in our project as much as we enjoyed creating and integrating them. If you have any questions or need further information about the assets used, feel free to reach out.
