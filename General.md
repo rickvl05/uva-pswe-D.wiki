@@ -26,6 +26,9 @@ The game was created in Godot, a game engine that is easy to learn for new users
 
 # Testing
 ## Unit Tests
-We used GUT (Godot Unit Testing) for our unit testing. GUT is a powerful testing framework designed specifically for the Godot Engine. It allows for easy creation and execution of unit tests, ensuring that our game's codebase remains reliable and maintainable. We choose GUT since it is recommended by Godot. However we found that GUT does not allow, or does not make it easy, to do integration tests. Which is why choose to have an open beta where we let the community test our game and provide them with the means to report any bugs they might have found. 
+We used GUT (Godot Unit Testing) for our unit testing. GUT is a powerful testing framework designed specifically for the Godot Engine. It allows for easy creation and execution of unit tests, ensuring that our game's codebase remains reliable and maintainable. We choose GUT since it is recommended by Godot and it offers a directly integrated framework. However we found that GUT does not allow, or does not make it easy, to do integration tests. Which is why choose to have an open beta where we let the community test our game and provide them with the means to report any bugs they might have found. 
+
+## Open beta
+To make rare syncronization bugs between players testable, we've put up an open beta. With this open beta, playtesters can play T-Stax and report any bugs via our discord server. This open beta offers us to find as many bugs as possible within our code. Some bugs require a lot of specific actions to occur in sequence, or even in short time to happen, so writing unit tests for these phenomena wouldn't be feasible. Hence why we chose this open beta approach to cover the testing of our code where unit tests couldn't be written for.
 
 
