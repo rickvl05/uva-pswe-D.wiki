@@ -1,8 +1,8 @@
 # Introduction
-In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. Whether it's arranging obstacles, setting up challenges, or defining the aesthetic backdrop, the level editor provides a user-friendly interface for crafting intricate gameplay experiences. Players can experiment with different combinations of assets to tailor levels to their preferences, fostering creativity and offering endless possibilities for game design.
+In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. You can set up challenges, or define the aesthetic background, the level editor provides a user-friendly interface for crafting nice gameplay experiences. Players can experiment with different combinations of assets to make levels to their preferences, encouraging creativity and offering endless possibilities for game design.
 # User Interface (UI) Overview
 
-The level editor interface is designed for ease of use and efficiency, featuring a toolbar at the top and a palette of items, tiles, and backgrounds on the right.
+The level editor interface is designed for an easy of use and efficiency, featuring a toolbar at the top and a palette of items, tiles, and backgrounds on the right.
 
 **Toolbar Buttons:** 
 The toolbar includes buttons for essential actions such as Save, Load, Clear, Test, and Exit. These buttons provide quick access to common functions, streamlining the editing process.
