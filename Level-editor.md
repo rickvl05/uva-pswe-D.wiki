@@ -62,7 +62,7 @@ func _process(_delta: float) -> void:
 ```
 De _process-functie verwerkt alleen noodzakelijke updates afhankelijk van de huidige status (zoals GlobalLevelEditor.playing). Dit minimaliseert onnodige berekeningen en verbetert de energie-efficiëntie.
 
-### Vermijden van onnodige herhalingen en loops
+### Avoiding Unnecessary Repetitions and Loops
 **Using Efficient Algorithms for Drawing Functions:**
 ```GDScript
 func draw_line_tiles(start_pos: Vector2i, end_pos: Vector2i, layer: int):
