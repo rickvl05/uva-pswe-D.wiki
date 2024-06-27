@@ -2,24 +2,24 @@
 In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. You can set up challenges, or define the aesthetic background, the level editor provides a user-friendly interface for crafting nice gameplay experiences. Players can experiment with different combinations of assets to make levels to their preferences, encouraging creativity and offering endless possibilities for game design.
 # User Interface (UI) Overview
 
-The level editor interface is designed for an easy of use and efficiency, featuring a toolbar at the top and a palette of items, tiles, and backgrounds on the right.
+The level editor interface is designed for ease of use and efficiency. There is a toolbar at the top of the screen and a palette of items, tiles, and backgrounds on the right.
 
 **Toolbar Buttons:** 
-The toolbar includes buttons for essential actions such as Save, Load, Clear, Test, and Exit. These buttons provide quick access to common functions, streamlining the editing process.
+The toolbar has buttons to save, load, clear, play test, and exit the level.
 
 **Mode Selection:**
-Options for drawing lines, erasing, and creating squares are available, allowing for versatile editing capabilities. The square toggle, in particular, enables users to easily create large squares, simplifying the process of designing larger structures or areas within the level.
+There are options for drawing lines, erasing, and creating squares. These options allow  for easy editing. The square toggle enables users to easily create large squares of tiles, simplifying the process of designing larger structures or the background for the level. There is also a toggle for Dark Mode, so that you also can make dark levels.
 
-**Dark Mode Toggle:**
- A toggle for Dark Mode is included, so that you also can make dark levels.
 
 **Item, Tile, and Background Palette:** 
-The right side of the interface displays the available items, tiles, and backgrounds that can be used in level design. This palette allows users to easily select and place different assets in the level, including the option to change the background, providing additional customization for the visual style of the level.
+The right side of the interface displays the available items, decor, tiles, and backgrounds that can be used in level design. This palette allows users to easily select and place different assets in the level.
 
-**Grid-Based Canvas:** 
-The main editing area is a grid-based canvas, where users can place and manipulate tiles and items. The grid ensures alignment and precision in design.
 
 # Implementation Choices
+
+
+## Grid-Based Canvas:
+The main editing area is a grid-based canvas, where users can place and manipulate tiles and items. The grid ensures alignment and precision in design.
 
 ## Use of TileMap for Tile Management
 
