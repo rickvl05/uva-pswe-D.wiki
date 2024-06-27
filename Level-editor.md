@@ -41,7 +41,7 @@ Bresenham's line algorithm is a raster-based algorithm used for drawing straight
 The algorithm starts with the starting and ending coordinates of the line and then determines which points on the raster should be marked to form the line. It calculates the differences in the x- and y-coordinates (dx and dy) and uses these values to determine the direction of the line. The algorithm follows a decision-making process to determine whether the line moves more horizontally or vertically, marking the appropriate points on the raster as it makes these decisions.
 
 # Green-coding
-Our project adheres to Green Coding principles by implementing various techniques and practices that promote energy efficiency and sustainability. Below are some specific examples from our code that demonstrate how we apply Green Coding:
+Our project follows the Green Coding principles by implementing various techniques and practices that promote energy efficiency and sustainability. Below are some specific examples from our code that demonstrate how we apply Green Coding:
 
 **Lazy Loading of Resources:**
 ```GDScript
