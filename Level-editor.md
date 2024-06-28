@@ -1,5 +1,5 @@
 # Introduction
-In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, decor and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. You can set up challenges, or define the aesthetic background. The level editor provides a user-friendly interface for crafting nice gameplay experiences. Players can experiment with different combinations of assets to make levels to their preferences, encouraging creativity and offering endless possibilities for game design.
+In T-Stax, there's also a level editor that allows users to create their own levels using various items, tiles, decor and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their own creative vision. You can set up challenges, or define the aesthetic background. The level editor provides a user-friendly interface for crafting nice game-play experiences. Players can experiment with different combinations of assets to make levels to their preferences, encouraging creativity and offering endless possibilities for game design.
 # User Interface (UI) Overview
 
 The level editor interface is designed for ease of use and efficiency. There is a toolbar at the top of the screen and a palette of items, tiles, decor and backgrounds on the right.
@@ -122,11 +122,11 @@ By setting minimum and maximum zoom levels, we limit the amount of rendering req
 ``` 
 When saving data, only essential information is recorded, minimizing storage space and shortening load times.
 # Features
-In order to make it easy and efficient for users to create their own levels we have implemented a number of features. The meaning behind these features ranges from ease of use to sharing capabilities.
+In order to make it easy and efficient for users to create their own levels we have implemented a number of features. The meaning behind these features ranges from easy of use to sharing capabilities.
 ## Save
-In order to save a level and be able to load it later on, or share it with other people. The editor is able to save all the data necessary to reconstruct the level later on in a JSON file. It saves the dark level toggle, for if you want to create a dark level, it saves all the items and their positions and it saves the tile data of each used cell in the grid.
+In order to save a level and be able to load it later on, or share with other people. The editor is able to save all the data necessary to reconstruct the level later on in a json file. It saves the dark level toggle, for if you want to create a dark level, it saves all the items and their positions and it saves the tile data of each used cell in the grid.
 ## Load
-If you want to continue working on a level you created earlier, or work on a level someone shared with you, you can load in a level that has been saved in a JSON file. Be sure that the level was saved by the latest version otherwise, the loader will not find certain essential data it needs for reconstruction.
+If you want to continue working on a level you created earlier, or work on a level someone shared with you, you can load in a level that has been saved in a json file. Be sure that the level was saved by the latest version otherwise the loader will not find certain essential data it need for reconstruction.
 ## Clear
 This feature clears the level of all items and tiles so you can start with a fresh empty canvas. It does this while also freeing all the allocated items in the level so no unnecessary memory is used.
 ## Test
@@ -134,19 +134,19 @@ This feature saves the level and then immediately loads the level into a gamepla
 ## Exit
 Makes the user go back to the main menu.
 ## Dark
-This is a toggle button for making the level that is currently being worked on a "dark" level, which means you will need a light source to see anything. This is implemented the same way as the regular dark levels implemented it. It is advised to place backgrounds in the level if you want to make a dark level, since the light can only interact with items and tiles that are actually there, meaning the standard background, which kinda functions as a "void" will not be dark. This can lead to a level that has dark blocks and items but a grey background.
+This is a toggle button for making the level that is currently being worked on a "dark" level, which means you will need a light source to see anything during play time. This is implemented the same way as in the regular dark levels. It is advised to place backgrounds in the level if you want to make a dark level, since the light can only interact with items and tiles that are actually present with a background. Meaning the standard background, which functions as a "void" will cause undefined behavior, leading to a level that has dark blocks and items but a grey background.
 ## Line
-This is a toggle button for using the line tool, which uses the bresenham's algorithm to draw straight lines in the grid. It will not erase any already placed items that are on the line, but it will overwrite any already placed tiles.
+This is a toggle button for using the line tool, which uses Bresenham's algorithm to draw straight lines in the grid. It will not erase any already placed items that are on the line, but it will overwrite any already placed tiles.
 ## Erase
-This is a toggle button for using the eraser tool, when toggled on, a click on a cell will delete the object occupying the cell instead of placing an item or tile there. This is useful for deleting items since they can not be overwritten by placing something else over it.
+This is a toggle button for using the eraser tool, when toggled on, a click on a cell will delete the object occupying the cell instead of placing an item or tile there. This is useful for deleting items specifically, since they can not be overwritten by placing something else over it.
 ## Square
-This is a toggle button for using the square tool, which will make square using the start point of the drag and the point where it gets released. This is useful for quickly filling up empty spaces or backgrounds so that you don't have to place it one by one. This tool also does not overwrite already placed items but will overwrite already placed tiles.
+This is a toggle button for using the square tool, which will make a square using the start point of the drag and the point where it gets released. This is useful for quickly filling up empty spaces or backgrounds so that tiles don't have to be placed one by one. This tool also does not overwrite already placed items but will overwrite already placed tiles.
 # Item menu
 ## Items
-This tab contains items that will impact gameplay, such as a bomb or a lantern. But it also contains checkpoints and a spawnpoint. Some of these items are limited, like the spawnpoint or the key, since there can only be one. The items are loaded in as images in the editor and later on, while playing, will be loaded as the actual items.
+This tab contains items that will impact gameplay, such as bombs or lanterns. Additionally, it also contains level-editor-only items with checkpoints and a spawnpoint. Some of these items are limited, like the spawnpoint or the key, since there can only be one. The items are loaded in as images in the editor and later on, while playing, will be loaded as the actual items to limit unnecessary loading of assets.
 ## Tiles
 This tab contains the regular terrain, like dirt and stone blocks, which can be used to create the bulk of a level. The tiles are placed down into a tilemap, this is different from how the items are placed. This is for ease of use and is more efficient than creating a texture for each tile and placing that into the editor.
 ## Background
-This tab contains the background tiles used for making the level colourful and giving the darkness mechanics an actual background to darken. These tiles can be placed behind other tiles and items, and follow the same placement logic as the regular tiles.
+This tab contains the background tiles used for making the level colorful and giving the darkness mechanics an actual background to darken. These tiles can be placed behind other tiles and items, and follow the same placement logic as the regular tiles.
 ## Decor
 This tab contains the decor tiles, these tiles are used to make a level look more interesting. These tiles are purely for decoration and do not interact with the player or any other items. They follow the same placement logic as regular tiles and are placed down on the same layer as the regular ones, but do not have any physics bound to them.
