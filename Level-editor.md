@@ -148,4 +148,5 @@ This tab contains items that will impact gameplay, such as a bomb or a lantern. 
 This tab contains the regular terrain, like dirt and stone blocks, which can be used to create the bulk of a level. The tiles are placed down into a tilemap, this is different from how the items are placed. This is for ease of use and is more efficient than creating a texture for each tile and placing that into the editor.
 ## Background
 This tab contains the background tiles used for making the level colourful and giving the darkness mechanics an actual background to darken. These tiles can be placed behind other tiles and items, and follow the same placement logic as the regular tiles.
-
+## Decor
+This tab contains the decor tiles, these tiles are used to make a level look more interesting. These tiles are purely for decoration and do not interact with the player or any other items. They follow the same placement logic as regular tiles and are placed down on the same layer as the regular ones, but do not have any physics bound to them.
