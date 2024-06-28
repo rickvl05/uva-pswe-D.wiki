@@ -132,7 +132,7 @@ This feature clears the level of all items and tiles so you can start with a fre
 ## Test
 This feature saves the level and then immediately loads the level into a gameplay environment. This loader functions differently from the regular loader since we have to load in the actual objects alongside the gameplay aspects instead of just an image. We have done this by using the code that was used by the regular levels and simply executing it inside this custom made scene.
 ## Exit
-Makes the user go back to the main menu.
+The exit feature is designed to efficiently guide users back to the main menu after they leave a level. 
 ## Dark
 This is a toggle button for making the level that is currently being worked on a "dark" level, which means you will need a light source to see anything during play time. This is implemented the same way as in the regular dark levels. It is advised to place backgrounds in the level if you want to make a dark level, since the light can only interact with items and tiles that are actually present with a background. Meaning the standard background, which functions as a "void" will cause undefined behavior, leading to a level that has dark blocks and items but a grey background.
 ## Line
