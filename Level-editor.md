@@ -127,4 +127,14 @@ In order to make it easy and efficient for users to create their own levels we h
 In order to save a level and be able to load it later on, or share with other people. The editor is able to save all the data necessary to reconstruct the level later on in a json file. It saves the dark level toggle, for if you want to create a dark level, it saves all the items and their positions and it saves the tile data of each used cell in the grid.
 ## Load
 If you want to continue working on a level you created earlier, or work on a level someone shared with you, you can load in a level that has been saved in a json file. Be sure that the level was saved by the latest version otherwise the loader will not find certain essential data it need for reconstruction.
+## Clear
+This feature clears the level of all items and tiles so you can start with a fresh empty canvas. It does this while also freeing all the allocated items in the level so no unnecessary memory is used.
+## Test
+This feature saves the level and then immediately loads the level into a gameplay environment. This loader functions differently from the regular loader since we have to load in the actual objects alongside the gameplay aspects instead of just an image. We have done this by using the code that was used by the regular levels and simply executing it inside this custom made scene.
+## Exit
+Makes the user go back to the main menu
+## Dark
+This is a toggle button for making the level that is currently being worked on a "dark" level, which means you will need a light source to see anything. This is implemented the same way as the regular dark levels implemented it. It is advised to place backgrounds in the level if you want to make a dark level, since the light can only interact with items and tiles that are actually there, meaning the standard background, which kinda functions as a "void" will not be dark. This can lead to a level that has dark blocks and items but a grey background.
+## Line
+
 
