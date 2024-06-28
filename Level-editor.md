@@ -2,16 +2,16 @@
 In T-Stax, there's also a level editor that allows you to create your own levels using various items, tiles, decor and backgrounds. This tool empowers players to design unique game environments by placing and customizing elements according to their creative vision. You can set up challenges, or define the aesthetic background. The level editor provides a user-friendly interface for crafting nice gameplay experiences. Players can experiment with different combinations of assets to make levels to their preferences, encouraging creativity and offering endless possibilities for game design.
 # User Interface (UI) Overview
 
-The level editor interface is designed for ease of use and efficiency. There is a toolbar at the top of the screen and a palette of items, tiles, and backgrounds on the right.
+The level editor interface is designed for ease of use and efficiency. There is a toolbar at the top of the screen and a palette of items, tiles, decor and backgrounds on the right.
 
 **Toolbar Buttons:** 
-The toolbar has buttons to save, load, clear, play test, and exit the level.
+The toolbar has buttons to save, load, clear, test, and exit the level.
 
 **Mode Selection:**
-There are options for drawing lines, erasing, and creating squares. These options allow  for easy editing. The square toggle enables users to easily create large squares of tiles, simplifying the process of designing larger structures or the background for the level. There is also a toggle for Dark Mode, so that you also can make dark levels.
+There are options for drawing lines, erasing objects, and creating squares. These options allow for easy editing. The square toggle enables users to easily create large squares of tiles, simplifying the process of designing larger structures or the background for the level. There is also a toggle for the dark mode so that you also can make dark levels.
 
 
-**Item, Tile, and Background Palette:** 
+**Item, Tile, decor and Background Palette:** 
 The right side of the interface displays the available items, decor, tiles, and backgrounds that can be used in level design. This palette allows users to easily select and place different assets in the level.
 
 
