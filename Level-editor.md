@@ -138,5 +138,14 @@ This is a toggle button for making the level that is currently being worked on a
 ## Line
 This is a toggle button for using the line tool, which uses the bresenham's algorithm to draw straight lines in the grid. It will not erase any already placed items that are on the line, but it will overwrite any already placed tiles.
 ## Erase
+This is a toggle button for using the eraser tool, when toggled on, a click on a cell will delete the object occupying the cell instead of placing an item or tile there. This is useful for deleting items since they can not be overwritten by placing something else over it.
+## Square
 This is a toggle button for using the square tool, which will make square using the start point of the drag and the point where it gets released. This is useful for quickly filling up empty spaces or backgrounds so that you don't have to place it one by one. This tool also does not overwrite already placed items but will overwrite already placed tiles.
+# Item menu
+## Items
+This tab contains items that will impact gameplay, such as a bomb or a lantern. But it also contains checkpoints and a spawnpoint. Some of these items are limited, like the spawnpoint or the key, since there can only be one. The items are loaded in as images in the editor and later on, while playing, will be loaded as the actual items.
+## Tiles
+This tab contains the regular terrain, like dirt and stone blocks, which can be used to create the bulk of a level. The tiles are placed down into a tilemap, this is different from how the items are placed. This is for ease of use and is more efficient than creating a texture for each tile and placing that into the editor.
+## Background
+This tab contains the background tiles used for making the level colourful and giving the darkness mechanics an actual background to darken. These tiles can be placed behind other tiles and items, and follow the same placement logic as the regular tiles.
 
