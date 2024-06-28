@@ -121,7 +121,7 @@ By setting minimum and maximum zoom levels, we limit the amount of rendering req
         file.close()
 ``` 
 When saving data, only essential information is recorded, minimizing storage space and shortening load times.
-#Features
+# Features
 In order to make it easy and efficient for users to create their own levels we have implemented a number of features. The meaning behind these features ranges from easy of use to sharing capabilities.
 ##Save
 In order to save a level and be able to load it later on, or share with other people. The editor is able to save all the data necessary to reconstruct the level later on in a json file. It saves the dark level toggle, for if you want to create a dark level, it saves all the items and their positions and it saves the tile data of each used cell in the grid.
