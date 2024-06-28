@@ -136,5 +136,7 @@ Makes the user go back to the main menu
 ## Dark
 This is a toggle button for making the level that is currently being worked on a "dark" level, which means you will need a light source to see anything. This is implemented the same way as the regular dark levels implemented it. It is advised to place backgrounds in the level if you want to make a dark level, since the light can only interact with items and tiles that are actually there, meaning the standard background, which kinda functions as a "void" will not be dark. This can lead to a level that has dark blocks and items but a grey background.
 ## Line
-
+This is a toggle button for using the line tool, which uses the bresenham's algorithm to draw straight lines in the grid. It will not erase any already placed items that are on the line, but it will overwrite any already placed tiles.
+## Erase
+This is a toggle button for using the square tool, which will make square using the start point of the drag and the point where it gets released. This is useful for quickly filling up empty spaces or backgrounds so that you don't have to place it one by one. This tool also does not overwrite already placed items but will overwrite already placed tiles.
 
